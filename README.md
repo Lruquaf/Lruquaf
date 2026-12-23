@@ -28,15 +28,16 @@ I’m a computer engineer with 3+ years of experience building software. I’ve 
 
 ## Networking labs
 
-I’m developing hands-on networking skills through the Jeremy’s IT Lab CCNA 200-301 course, Cisco Packet Tracer, and Tanenbaum’s *Computer Networks*. Here are three things I’ve worked through in the lab.
+I completed the lab syllabus of the Jeremy’s IT Lab CCNA 200-301 course in Cisco Packet Tracer, alongside Tanenbaum’s *Computer Networks*. **[My-Networking-Labs](https://github.com/Lruquaf/My-Networking-Labs)** holds 48 labs, each with its topology file, a diagram and a written report, plus a 75-page book of course notes built from Markdown.
 
-- **Static routing.** Diagnosed routing faults involving next hops, outgoing interfaces, and IPv4 addresses across a three-router topology.
-- **Switching.** Identified the root bridge and traced spanning-tree port roles across four switches to explain which links forwarded traffic.
-- **Dynamic routing.** Configured single-area OSPF and EIGRP in separate multi-router labs, working with loopbacks, passive interfaces, and default route origination.
+- **CCNA Mega Lab.** Built a 31-device, two-office campus network with redundant core switches and two internet links: EtherChannel, Rapid PVST+ and HSRP aligned per VLAN, OSPF, DHCP relay, NAT, ACLs, port security, DHCP snooping, Dynamic ARP Inspection, IPv6 and a controller-managed WLAN. I compared every device configuration with the answer network in the activity file and traced the mistakes I had fixed along the way.
+- **Troubleshooting.** Diagnosed static routing and OSPF faults across multi-router topologies, from wrong next hops to timer and network-type mismatches, and checked both directions of each path.
+- **Switching.** Calculated root bridges and spanning-tree port roles by hand, then tuned per-VLAN load sharing across distribution switches.
+- **Services and security.** Configured DHCP, DNS, NTP, SNMP, Syslog, SSH, NAT and PAT, standard and extended ACLs, QoS, GRE tunnels and wireless LAN controllers.
 
-The course also covers IPv6, DHCP, NAT, access control, wireless fundamentals, and network programmability.
+Outside Packet Tracer, I use Wireshark and tcpdump to inspect traffic, VirtualBox and VMware Workstation for lab virtual machines, and PuTTY and SecureCRT for SSH and console access.
 
-I’m interested in network automation because it builds on work I already do with Python, REST APIs, and shell scripts. My deployment work has also given me experience with SSH, container networking, and service health checks. I’m bringing the same habit of checking observable system state to my routing and switching labs.
+I’m interested in network automation because it builds on work I already do with Python, REST APIs, and shell scripts. My deployment work has also given me experience with SSH, container networking, and service health checks. I bring the same habit of checking observable system state to my routing and switching labs.
 
 ## Tools I work with
 
@@ -45,6 +46,7 @@ I’m interested in network automation because it builds on work I already do wi
 | Application development | TypeScript, Node.js, React, Next.js, NestJS, Python, Flask |
 | Backend and infrastructure | REST APIs, PostgreSQL, Redis, MongoDB, Linux, Docker Compose, GitHub Actions |
 | Blockchain and quality | Solidity, EVM, Foundry, Safe, fuzz and invariant testing, API integration tests |
-| Networking practice | Cisco IOS, Packet Tracer, TCP/IP, subnetting, VLANs, STP, OSPF, EIGRP |
+| Networking | Cisco IOS, Packet Tracer, TCP/IP, subnetting, VLANs, STP, EtherChannel, OSPF, EIGRP, HSRP, ACLs, NAT, IPv6 |
+| Network tools and labs | Wireshark, tcpdump, VirtualBox, VMware Workstation, PuTTY, SecureCRT |
 
 I co-founded and taught at TAU Blockchain. I use AI coding tools to help plan changes, explore implementations, and test behavior. I own the architecture decisions and verify the results.
